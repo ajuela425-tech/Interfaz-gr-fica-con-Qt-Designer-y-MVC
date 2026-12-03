@@ -127,12 +127,12 @@ class VistaCine:
 
         logo = QLabel(self.ventana.centralWidget())
         logo.setObjectName("lblLogo")
-        logo.setGeometry(15, 5, 65, 65)
+        logo.setGeometry(10, 3, 76, 76)
         logo.setAlignment(Qt.AlignmentFlag.AlignCenter)
         logo.setPixmap(
             pixmap.scaled(
-                60,
-                65,
+                72,
+                72,
                 Qt.AspectRatioMode.KeepAspectRatio,
                 Qt.TransformationMode.SmoothTransformation,
             )
