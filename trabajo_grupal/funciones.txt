@@ -1,0 +1,5 @@
+codigo,pelicula,precio,asientos
+1,Coco,4.5,80
+2,Intensamente 2,4.5,56
+3,Moana 2,5.0,40
+4,Lluvia de hamburguesas,5.0,59
