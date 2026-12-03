@@ -435,3 +435,13 @@ class VistaCine:
 
     def mostrar_informacion(self, mensaje: str) -> None:
         QMessageBox.information(self.ventana, "Cine Cuenca Plaza", mensaje)
+
+    def confirmar_anulacion(self) -> bool:
+        respuesta = QMessageBox.question(
+            self.ventana,
+            "Confirmar anulación",
+            "¿Está seguro de que desea anular esta entrada?",
+            QMessageBox.StandardButton.Yes | QMessageBox.StandardButton.No,
+            QMessageBox.StandardButton.No,
+        )
+        return respuesta == QMessageBox.StandardButton.Yes

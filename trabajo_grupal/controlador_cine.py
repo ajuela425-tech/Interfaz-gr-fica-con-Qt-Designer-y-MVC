@@ -96,6 +96,9 @@ class ControladorCine:
         self.vista.mostrar_pagina(3)
 
     def anular_entrada(self):
+        if not self.vista.confirmar_anulacion():
+            return
+
         numero = self.vista.campo_numero_entrada.text().strip()
         try:
             entrada = self.modelo.anular(numero)
