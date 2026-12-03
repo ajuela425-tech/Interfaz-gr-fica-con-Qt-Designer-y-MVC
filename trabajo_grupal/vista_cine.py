@@ -84,7 +84,7 @@ class VistaCine:
         )
         self.lbl_recaudacion = self._buscar_widget(QLabel, "lblRecaudacion")
         self.lbl_funcion_mas_vendida = self._buscar_widget(
-            QLabel, "lblFuncionMasVendida"
+            QLabel, "lblFuncionMasVendida" 
         )
         self.lbl_valor_funciones = self._buscar_widget(QLabel, "lblValorFunciones")
         self.lbl_valor_entradas = self._buscar_widget(QLabel, "lblValorEntradas")
